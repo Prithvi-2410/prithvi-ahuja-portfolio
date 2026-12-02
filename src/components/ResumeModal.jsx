@@ -65,7 +65,7 @@ export default function ResumeModal({ isOpen, onClose }) {
             <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-dark-muted">
               <span className="flex items-center gap-1.5"><MapPin className="w-3.5 h-3.5 text-accent" /> Nagpur, India</span>
               <span className="flex items-center gap-1.5"><Mail className="w-3.5 h-3.5 text-accent" /> prithviahuja24@gmail.com</span>
-              <span className="flex items-center gap-1.5"><Phone className="w-3.5 h-3.5 text-accent" /> +91 86682 82619</span>
+              
             </div>
           </div>
 
